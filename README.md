@@ -11,10 +11,10 @@ Full-stack developer passionate about building innovative solutions and contribu
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=almighty07god&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DeveshTheDev&show_icons=true&theme=radical)
 
 ## 🔥 Streak Stats
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=almighty07god&theme=radical)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=DeveshTheDev&theme=radical)
 
 ## 🌱 Currently Working On
 - Building AI-powered applications
